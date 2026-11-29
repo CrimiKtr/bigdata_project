@@ -12,9 +12,7 @@
 - brut : `s3://user-t-ince-ece/bigdata_project/raw/fr-en-ips_colleges.csv`
 - traité : `s3://user-t-ince-ece/bigdata_project/processed/` (`ips_colleges_clean.parquet`, `ips_academie_secteur.parquet`, `ecart_public_prive.parquet`, `rapport_qualite.json`, `verification.json`, `benchmark_resultats.csv`, `spark/ecart_public_prive/` et `spark_resultats.json`)
 
-**Résultat principal** : au niveau national, l'IPS moyen des collèges privés sous contrat dépasse celui des collèges publics de 13,13 points en 2016 et de 14,26 points en 2021 (hausse chaque année). Détail par académie dans `ecart_public_prive.parquet`.
-
-**Reproduction** (terminal du service VSCode-python Onyxia) :
+**Reproduction** (terminal du service vscode-pyspark Onyxia) :
 1. `git clone https://github.com/CrimiKtr/bigdata_project.git && cd bigdata_project`
 2. `export TZ=Europe/Paris && export S3_BUCKET=user-<identifiant>` puis `python src/s3_utils.py check` (doit afficher ACCÈS S3 OK)
 3. `pip install -r src/requirements.txt`
